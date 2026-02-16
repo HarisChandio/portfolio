@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-outfit);
+  --font-body: var(--font-inter);
+
+  --color-primary: #FF5F00;
+  --color-dark: #111111;
+  --color-light: #F6F4F0;
+  --color-text-main: #111111;
+  --color-text-dim: #666666;
+  --color-white: #FFFFFF;
+
+  --breakpoint-xs: 26.5625rem;
+
+  --animate-rotate: rotate 10s linear infinite;
+  --animate-fade-in-up: fade-in-up 0.6s ease-out forwards;
+
+  @keyframes rotate {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-light);
+  color: var(--color-text-main);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+}
+
+/* Animation utility class */
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+  opacity: 0;
+}
