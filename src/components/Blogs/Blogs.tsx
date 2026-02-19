@@ -11,7 +11,9 @@ import blog3 from "@/public/blog/blog3.png";
 import blog4 from "@/public/blog/blog4.jpg";
 import blog5 from "@/public/blog/blog5.jpg";
 
+import { Pagination } from "swiper/modules";
 import "swiper/css";
+import "swiper/css/pagination";
 
 export default function Blogs() {
   const swiperRef = useRef<SwiperType | null>(null);
@@ -157,6 +159,13 @@ export default function Blogs() {
 
         {/* Swiper */}
         <Swiper
+          modules={[Pagination]}
+          pagination={{
+            clickable: true,
+            el: ".custom-pagination",
+            bulletClass: "custom-bullet",
+            bulletActiveClass: "custom-bullet-active",
+          }}
           spaceBetween={24}
           onSwiper={(swiper) => {
             swiperRef.current = swiper;
@@ -207,9 +216,7 @@ export default function Blogs() {
                       {blog.description}
                     </p>
 
-                    <div
-                      className="inline-flex items-center gap-[8px] font-bold text-primary text-[0.95rem] hover:underline mt-auto"
-                    >
+                    <div className="inline-flex items-center gap-[8px] font-bold text-primary text-[0.95rem] hover:underline mt-auto">
                       Read Article
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -232,6 +239,7 @@ export default function Blogs() {
             </SwiperSlide>
           ))}
         </Swiper>
+        <div className="custom-pagination mt-10 flex justify-center"></div>
       </div>
     </section>
   );
