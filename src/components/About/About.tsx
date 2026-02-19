@@ -1,4 +1,4 @@
-import { AsteriskIcon, CheckIcon, WavesIcon } from "lucide-react";
+import { CheckIcon, WavesIcon } from "lucide-react";
 import Image from "next/image";
 
 export default function About() {
