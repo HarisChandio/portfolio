@@ -4,12 +4,12 @@
   --font-display: var(--font-outfit);
   --font-body: var(--font-inter);
 
-  --color-primary: #FF5F00;
+  --color-primary: #ff5f00;
   --color-dark: #111111;
-  --color-light: #F6F4F0;
+  --color-light: #f6f4f0;
   --color-text-main: #111111;
   --color-text-dim: #666666;
-  --color-white: #FFFFFF;
+  --color-white: #ffffff;
 
   --breakpoint-xs: 26.5625rem;
 
@@ -63,4 +63,19 @@ h6 {
 .animate-fade-in-up {
   animation: fade-in-up 0.6s ease-out forwards;
   opacity: 0;
+}
+
+.custom-bullet {
+  width: 10px;
+  height: 10px;
+  background: #ff5f00;
+  border-radius: 20px;
+  margin: 0 6px !important;
+  transition: all 0.3s ease;
+}
+
+.custom-bullet-active {
+  background: #ff5f00;
+  width: 28px;
+  border-radius: 20px;
 }
